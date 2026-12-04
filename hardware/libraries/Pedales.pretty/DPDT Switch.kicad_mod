@@ -1,0 +1,172 @@
+(footprint "DPDT Switch"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -7.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9448e656-334b-4cc6-a05e-ee7381db4047")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "DPDT Switch"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "defb657d-9ba2-400a-abd3-7a01c543f5ea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dac2b00e-0533-411c-93a1-8d3cd8cf2d39")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3dcf9a85-d1fe-43c5-ba16-482f0fdcb3f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -6.25 -6.5)
+		(end 6.25 6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1d1b0e73-c528-4026-ade1-f6358f1a6b5e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f84fe44f-46d1-41ec-9bb1-19fa385929da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at -2.4 -4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "46e42087-2a5a-45af-9455-f787154eac75")
+	)
+	(pad "2" thru_hole oval
+		(at -2.4 0)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "24d32213-a7e4-41ea-9bd8-96ed4028bd17")
+	)
+	(pad "3" thru_hole oval
+		(at -2.4 4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "27d73b89-998a-4e25-8021-2d97a4e0d285")
+	)
+	(pad "4" thru_hole oval
+		(at 2.4 -4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8d98bc2b-cd24-4051-b140-11445a4908d2")
+	)
+	(pad "5" thru_hole oval
+		(at 2.4 0)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "93d1edc4-d8df-4731-ba74-68f629da937d")
+	)
+	(pad "6" thru_hole oval
+		(at 2.4 4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0df31d3a-af3d-4e0f-9fb3-e1e4b6774d55")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.SilkS")
+		(uuid "63844856-9268-4159-8edc-48b11f8b4531")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -6.25 -6.5) (xy 6.25 -6.5) (xy 6.25 6.5) (xy -6.25 6.5)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../3d-models/DPDT Switch.STEP"
+		(offset
+			(xyz 0 0 5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -0 -90)
+		)
+	)
+)

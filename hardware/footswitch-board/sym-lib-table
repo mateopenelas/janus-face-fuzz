@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Pedales")(type "KiCad")(uri "${KIPRJMOD}/../libraries/00pedales.kicad_sym")(options "")(descr "Custom symbols for Janus Face"))
+)

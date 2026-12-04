@@ -1,0 +1,15 @@
+# KiCad backups, caches and local settings
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+~*
+_autosave-*
+*.bak
+*.kicad_sch-bak
+*.net
+
+# Third-party 3D models (not redistributed; see hardware/3d-models/README.md)
+hardware/3d-models/*.step
+hardware/3d-models/*.STEP
+hardware/3d-models/*.stp

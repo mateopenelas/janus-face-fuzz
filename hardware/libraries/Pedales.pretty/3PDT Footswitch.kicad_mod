@@ -1,0 +1,248 @@
+(footprint "3PDT Footswitch"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -9.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3eb0b569-1cd9-43be-a6a1-dba092cd1493")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "3PDT Footswitch"
+		(at 0.7 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "adaea2c1-b8ef-4b05-a58d-43a3330ffeb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ebf80203-a9ea-4e1d-932a-837298ed241a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27f5744f-1cdc-4eb8-af0f-4e1ba202a6f0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -9.8 -8.5)
+		(end 9.8 -8.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c1eed256-bcb8-48af-8788-f8b966b5f34a")
+	)
+	(fp_line
+		(start -9.8 8.5)
+		(end -9.8 -8.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9abbd894-e33b-4bf9-865f-9898d7d5ff30")
+	)
+	(fp_line
+		(start 9.8 -8.5)
+		(end 9.8 8.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c8abd908-9b2a-41b5-bfb3-88c1c973f9ed")
+	)
+	(fp_line
+		(start 9.8 8.5)
+		(end -9.8 8.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "04988665-851f-440f-ba68-70f66a427979")
+	)
+	(fp_rect
+		(start -9.8 -8.5)
+		(end 9.8 8.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2189d46e-0a15-4810-82b2-121e1efc5a46")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.7 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d2c8bf6a-974b-4a16-bcf2-f0c0aa95df51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.7 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d2c8bf6a-974b-4a16-bcf2-f0c0aa95df51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at -5.3 -4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5672a80e-9279-4862-a7cd-fceabfae9b36")
+	)
+	(pad "2" thru_hole oval
+		(at -5.3 0)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "94b78161-78a9-4b9d-a151-074cabdad9c2")
+	)
+	(pad "3" thru_hole oval
+		(at -5.3 4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "31ed029d-a228-4d61-9ec4-a79a3b6aa573")
+	)
+	(pad "4" thru_hole oval
+		(at 0 -4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a784028d-b701-427b-a9ee-91aca490a0f4")
+	)
+	(pad "5" thru_hole oval
+		(at 0 0)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e93263b8-fcc5-4e6a-b8cb-2ec06156892f")
+	)
+	(pad "6" thru_hole oval
+		(at 0 4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a36f872a-2ac0-44e8-b2b9-374baa532ac3")
+	)
+	(pad "7" thru_hole oval
+		(at 5.3 -4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "37892e5c-57be-4a99-967f-0cdce2082cf7")
+	)
+	(pad "8" thru_hole oval
+		(at 5.3 0)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6a502043-9e3d-4491-89f0-beefc4c606e7")
+	)
+	(pad "9" thru_hole oval
+		(at 5.3 4.8)
+		(size 3.6 2.4)
+		(drill oval 2.4 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e898dc66-0eed-47ce-a008-0ab701e9f58f")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.SilkS")
+		(uuid "dde2ce9e-5d47-4288-904e-57bdc4afc0c9")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -9.8 -8.5) (xy 9.8 -8.5) (xy 9.8 8.5) (xy -9.8 8.5)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../3d-models/3PDT Footswitch.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
